@@ -6,8 +6,8 @@
 📍 Hyderabad, India · Building Autonomous AI Desktop Pilots, Multi-Agent Systems & Windows Tools
 
 [![Company Organization](https://img.shields.io/badge/Company-DynamicalStudios%20Pvt%20Ltd-a78bfa?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd)
-[![Flagship Project](https://img.shields.io/badge/Flagship-Web--AI%20Body-ffffff?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/web-ai-body)
-[![Latest Release](https://img.shields.io/github/v/release/DynamicalStudios-Pvt-Ltd/web-ai-body?style=for-the-badge&color=22c55e&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/web-ai-body/releases/latest)
+[![Flagship Project](https://img.shields.io/badge/Flagship-HINA-ffffff?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/HINA)
+[![Latest Release](https://img.shields.io/github/v/release/DynamicalStudios-Pvt-Ltd/HINA?style=for-the-badge&color=22c55e&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/releases/latest)
 [![Followers](https://img.shields.io/github/followers/Luckyonegamer?style=for-the-badge&color=38bdf8&labelColor=000000)](https://github.com/Luckyonegamer)
 
 </div>
@@ -18,8 +18,8 @@
 
 - 🏢 **Founder & CEO** of [**DynamicalStudios Private Limited**](https://github.com/DynamicalStudios-Pvt-Ltd)
 - 🤖 Focused on **local-first AI agents**, **Computer Use automation**, **multi-model orchestration**, and **interactive desktop companions**
-- 🛠 Creator of [**Web-AI Body**](https://github.com/DynamicalStudios-Pvt-Ltd/web-ai-body) — bridging **Gemini, ChatGPT, Claude, Grok, DeepSeek & Perplexity** to full Windows PC, Chrome, and Android control
-- 💬 Open to collaborating on AI desktop tooling, automation workflows, and open-source software via [**GitHub Discussions**](https://github.com/DynamicalStudios-Pvt-Ltd/web-ai-body/discussions)
+- 🌸 Creator of [**HINA**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) — bridging **Gemini, ChatGPT, Claude, Grok, DeepSeek & Perplexity** to full Windows PC, Chrome, and Android control
+- 💬 Open to collaborating on AI desktop tooling, automation workflows, and open-source software via [**GitHub Discussions**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/discussions)
 
 ---
 
@@ -27,7 +27,7 @@
 
 | Project | Role | Highlights | Link |
 | --- | --- | --- | --- |
-| **Web-AI Body** | Creator & Architect | Standalone `.exe`, Built-in Multi-AI Windows, Dual-Brain Builder+Reviewer, Hina Companion, Background UIA, WinRT OCR, Voice, Cron/Watchers, Phone PWA + Telegram + ADB | [Explore Repo](https://github.com/DynamicalStudios-Pvt-Ltd/web-ai-body) |
+| **HINA** | Creator & Architect | Standalone `HINA.exe`, Built-in Multi-AI Windows, Dual-Brain Builder+Reviewer, Hina Companion, Background UIA, WinRT OCR, Voice, Cron/Watchers, Phone PWA + Telegram + ADB | [Explore Repo](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) |
 
 ---
 
