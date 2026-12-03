@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm @Luckyonegamer
+# 👋 Hey, I'm Dynamic
 
 **Founder & CEO at [**DynamicalStudios Private Limited**](https://github.com/DynamicalStudios-Pvt-Ltd)**  
 📍 Hyderabad, India · Building Autonomous AI Desktop Pilots, Multi-Agent Systems & Windows Tools
