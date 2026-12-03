@@ -3,10 +3,10 @@
 # 👋 Hey, I'm Dynamic
 
 **Founder & CEO at [**DynamicalStudios Private Limited**](https://github.com/DynamicalStudios-Pvt-Ltd)**  
-📍 Hyderabad, India · Building Autonomous AI Desktop Pilots, Multi-Agent Systems & Windows Tools
+📍 Hyderabad, India · Building Local-First AI Desktop Pilots, Extensible Multi-Agent Systems & 3D Companions
 
 [![Company Organization](https://img.shields.io/badge/Company-DynamicalStudios%20Pvt%20Ltd-a78bfa?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd)
-[![Flagship Project](https://img.shields.io/badge/Flagship-HINA-ffffff?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/HINA)
+[![Flagship Project](https://img.shields.io/badge/Flagship-HINA%20v2.0.0-ffffff?style=for-the-badge&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/HINA)
 [![Latest Release](https://img.shields.io/github/v/release/DynamicalStudios-Pvt-Ltd/HINA?style=for-the-badge&color=22c55e&labelColor=000000)](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/releases/latest)
 [![Followers](https://img.shields.io/github/followers/Luckyonegamer?style=for-the-badge&color=38bdf8&labelColor=000000)](https://github.com/Luckyonegamer)
 
@@ -17,9 +17,9 @@
 ### 🧑‍💻 About Me
 
 - 🏢 **Founder & CEO** of [**DynamicalStudios Private Limited**](https://github.com/DynamicalStudios-Pvt-Ltd)
-- 🤖 Focused on **local-first AI agents**, **Computer Use automation**, **multi-model orchestration**, and **interactive desktop companions**
-- 🌸 Creator of [**HINA**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) — bridging **Gemini, ChatGPT, Claude, Grok, DeepSeek & Perplexity** to full Windows PC, Chrome, and Android control
-- 💬 Open to collaborating on AI desktop tooling, automation workflows, and open-source software via [**GitHub Discussions**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/discussions)
+- 🤖 Focused on **local-first AI agents**, **MCP & plugin ecosystems**, **Windows OS self-healing automation**, and **interactive 3D companions**
+- 🌸 Creator of [**HINA v2.0**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) — combining **Gemini, ChatGPT, Claude, Grok, DeepSeek, Perplexity, Copilot, Le Chat, Qwen, local Ollama, and Official APIs** with full Windows PC, hidden Virtual Desktop, Chrome, and Android control
+- 💬 Open to collaborating on AI desktop tooling, MCP integrations, and open-source automation via [**GitHub Discussions**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/discussions)
 
 ---
 
@@ -27,7 +27,7 @@
 
 | Project | Role | Highlights | Link |
 | --- | --- | --- | --- |
-| **HINA** | Creator & Architect | Standalone `HINA.exe`, Built-in Multi-AI Windows, Dual-Brain Builder+Reviewer, Hina Companion, Background UIA, WinRT OCR, Voice, Cron/Watchers, Phone PWA + Telegram + ADB | [Explore Repo](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) |
+| **HINA v2.0.0** | Creator & Architect | `HINA.exe`, 3D Hina (`.vrm`/`.glb`/`.gltf` + 8+ expressions), MCP Client, `plugins/*.py` SDK, Community Routine Marketplace, Hybrid WebUI + Ollama + Official APIs, `CreateDesktopW` Hidden Worker, Parallel Sub-Agents, UIA Tree & Screen-Diff, SQLite Self-Healing, Macro Recorder, Phone PWA + Telegram + ADB | [Explore Repo](https://github.com/DynamicalStudios-Pvt-Ltd/HINA) |
 
 ---
 
@@ -35,8 +35,8 @@
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows%2011-000000?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
